@@ -1,0 +1,1 @@
+http://spring-boot-camp.readthedocs.org/ja/latest/index.html
